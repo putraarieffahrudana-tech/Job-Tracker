@@ -1,7 +1,7 @@
 <?php
 header("Content-Type: application/json");
 include "koneksi.php";
-
+/** @var mysqli $koneksi */
 $method = $_SERVER["REQUEST_METHOD"];
 
 if ($method == "GET") {
